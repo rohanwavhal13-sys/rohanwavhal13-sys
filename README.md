@@ -16,9 +16,9 @@
 
 <div align="center">
 
-# `01` // ABOUT ME
+# 👨‍💻 ・ THE DEVELOPER IDENTITY
 
-### <code>USER PROFILE DATABASE</code>
+### `USER PROFILE DATABASE // 001`
 
 <img src="https://img.shields.io/badge/IDENTITY-ROHAN%20WAVHAL-9D4EDD?style=for-the-badge&labelColor=100020"/>
 
@@ -57,7 +57,7 @@
 
 <div align="center">
 
-`PASSION FOR CODE` • `CURIOSITY FOR TECHNOLOGY` • `NEVER STOP LEARNING`
+`💡 PASSION FOR CODE` • `🧠 CURIOSITY FOR TECHNOLOGY` • `🚀 NEVER STOP LEARNING`
 
 </div>
 
@@ -65,9 +65,9 @@
 
 <div align="center">
 
-# `02` // CURRENT MISSION
+# ⚡ ・ ACTIVE OPERATIONS
 
-### <code>DEVELOPMENT ROADMAP</code>
+### `DEVELOPMENT ROADMAP // 002`
 
 </div>
 
@@ -108,7 +108,9 @@
 
 <div align="center">
 
-# `03` // TECH STACK
+# 🛠️ ・ DIGITAL ARSENAL
+
+### `TECHNOLOGY STACK // 003`
 
 <img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,git,github,vscode&theme=dark"/>
 
@@ -118,9 +120,9 @@
 
 <div align="center">
 
-# `04` // PROJECT DATABASE
+# 🚀 ・ PROJECT VAULT
 
-### <code>BUILDING IDEAS INTO REALITY</code>
+### `BUILDING IDEAS INTO REALITY // 004`
 
 </div>
 
@@ -168,11 +170,11 @@
 
 <div align="center">
 
-# `05` // GITHUB PERFORMANCE
+# 📊 ・ GITHUB COMMAND CENTER
 
-### <code>MY CODING ACTIVITY & STATISTICS</code>
+### `CODING ACTIVITY & ANALYTICS // 005`
 
-<img src="https://img.shields.io/badge/GITHUB-ANALYTICS-9D4EDD?style=for-the-badge&labelColor=100020"/>
+<img src="https://img.shields.io/badge/GITHUB-STATISTICS-9D4EDD?style=for-the-badge&labelColor=100020"/>
 
 <br/><br/>
 
@@ -192,24 +194,19 @@
 
 <div align="center">
 
-# `06` // FUTURE OBJECTIVES
+# 🎯 ・ NEXT LEVEL PROTOCOL
 
-### <code>NEXT LEVEL UNLOCKING SYSTEM</code>
+### `FUTURE DEVELOPMENT ROADMAP // 006`
+
+<img src="https://img.shields.io/badge/MISSION%20CONTROL-ACTIVE-9D4EDD?style=for-the-badge&labelColor=100020"/>
 
 </div>
 
 <table>
 <tr>
-<td colspan="2" align="center">
-
-<img src="https://img.shields.io/badge/MISSION%20CONTROL-ACTIVE-9D4EDD?style=for-the-badge&labelColor=100020"/>
-
-</td>
-</tr>
-<tr>
 <td width="50%">
 
-**[01] MASTER PYTHON**
+**🐍 01 // MASTER PYTHON**
 
 <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-C77DFF?style=flat-square"/>
 
@@ -218,7 +215,7 @@ Core concepts and problem solving.
 </td>
 <td width="50%">
 
-**[02] ADVANCE SQL**
+**🗄️ 02 // ADVANCE SQL**
 
 <img src="https://img.shields.io/badge/STATUS-CONTINUOUS-9D4EDD?style=flat-square"/>
 
@@ -229,7 +226,7 @@ Database queries and optimization.
 <tr>
 <td>
 
-**[03] WEB DEVELOPMENT**
+**🌐 03 // WEB DEVELOPMENT**
 
 <img src="https://img.shields.io/badge/STATUS-UPCOMING-7B2CBF?style=flat-square"/>
 
@@ -238,7 +235,7 @@ HTML, CSS and JavaScript.
 </td>
 <td>
 
-**[04] FULL STACK**
+**🚀 04 // FULL STACK**
 
 <img src="https://img.shields.io/badge/STATUS-LOCKED-CBA6F7?style=flat-square"/>
 
@@ -249,7 +246,7 @@ Django and React.
 <tr>
 <td>
 
-**[05] REAL PROJECTS**
+**⚙️ 05 // REAL PROJECTS**
 
 <img src="https://img.shields.io/badge/STATUS-TARGET-9D4EDD?style=flat-square"/>
 
@@ -258,7 +255,7 @@ Build practical applications.
 </td>
 <td>
 
-**[06] CAREER GOAL**
+**🏆 06 // CAREER GOAL**
 
 <img src="https://img.shields.io/badge/STATUS-MISSION-C77DFF?style=flat-square"/>
 
@@ -272,37 +269,37 @@ Become a Software Developer.
 
 <div align="center">
 
-# `07` // SYSTEM TERMINAL
+# 💻 ・ ROOT ACCESS TERMINAL
 
-### <code>ROHAN@GITHUB:~$ ./execute_profile.py</code>
+### `ROHAN@GITHUB:~$ ./execute_profile.py`
 
 <img src="https://img.shields.io/badge/TERMINAL-ROOT%20ACCESS-9D4EDD?style=for-the-badge&labelColor=100020"/>
 
 </div>
 
-```python
-┌─────────────────────────────────────────────┐
-│  ROHAN@DEVELOPER:~$ python profile.py       │
-├─────────────────────────────────────────────┤
-│                                             │
-│  [SYSTEM] Initializing developer profile... │
-│  [OK] User authenticated                    │
-│  [OK] Python learning mode activated        │
-│  [OK] SQL knowledge detected                │
-│  [OK] Development environment ready         │
-│                                             │
-│  USER       : Rohan Wavhal                  │
-│  ROLE       : Aspiring Developer            │
-│  DOMAIN     : Python Full Stack             │
-│  MINDSET    : NEVER GIVE UP                 │
-│                                             │
-│  MISSION:                                   │
-│  LEARN -> BUILD -> IMPROVE -> REPEAT        │
-│                                             │
-├─────────────────────────────────────────────┤
-│  SYSTEM STATUS : ONLINE                     │
-│  GIVING UP     : ERROR 404 NOT FOUND        │
-└─────────────────────────────────────────────┘
+```text
+╔══════════════════════════════════════════════╗
+║          ROHAN DEVELOPER TERMINAL            ║
+╠══════════════════════════════════════════════╣
+║                                              ║
+║  > Initializing developer profile...         ║
+║  > Authenticating user...             [ OK ] ║
+║  > Python learning mode...            [ ON ] ║
+║  > SQL knowledge...                   [ OK ] ║
+║  > Development environment...         [ READY]║
+║                                              ║
+║  USER      : Rohan Wavhal                    ║
+║  ROLE      : Aspiring Developer              ║
+║  DOMAIN    : Python Full Stack               ║
+║  STATUS    : Learning & Building             ║
+║                                              ║
+║  ┌────────────────────────────────────────┐  ║
+║  │  LEARN -> BUILD -> IMPROVE -> REPEAT   │  ║
+║  └────────────────────────────────────────┘  ║
+║                                              ║
+║  SYSTEM STATUS : ONLINE                      ║
+║  GIVING UP     : ERROR 404 NOT FOUND         ║
+╚══════════════════════════════════════════════╝
 ```
 
 ```python
@@ -310,6 +307,7 @@ class Developer:
 
     def __init__(self, name):
         self.name = name
+        self.skills = ["Python", "SQL"]
         self.goal = "Become a Software Developer"
 
     def work(self):
@@ -317,6 +315,7 @@ class Developer:
 
 
 me = Developer("Rohan Wavhal")
+
 print(me.work())
 ```
 
@@ -324,7 +323,9 @@ print(me.work())
 
 <div align="center">
 
-# `08` // CONNECT WITH ME
+# 🌐 ・ NETWORK CONNECTION
+
+### `LET'S CONNECT // 008`
 
 <a href="https://github.com/rohanwavhal13-sys">
 <img src="https://img.shields.io/badge/GITHUB-VISIT%20PROFILE-9D4EDD?style=for-the-badge&logo=github&logoColor=white&labelColor=100020"/>
@@ -336,7 +337,7 @@ print(me.work())
 
 <br/><br/>
 
-### `CODE • LEARN • BUILD • REPEAT`
+### 💜 `CODE • LEARN • BUILD • REPEAT`
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2CBF,50:241044,100:080014&height=130&section=footer"/>
 
