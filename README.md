@@ -1,14 +1,9 @@
 
-<!-- ===================================================== -->
-<!--                 ROHAN WAVHAL PROFILE                  -->
-<!--              BLACK + VIOLET CYBER THEME                -->
-<!-- ===================================================== -->
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:30105C,100:8A2BE2&height=200&section=header&text=ROHAN%20WAVHAL&fontSize=48&fontColor=E6CCFF&animation=fadeIn&fontAlignY=35&desc=PYTHON%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=58&descColor=C9A7FF"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+world;Python+Developer+in+Progress;SQL+%7C+Problem+Solving+%7C+Development;Building+my+future+one+line+at+a+time" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+world;Python+Developer+in+Progress;SQL+%7C+Problem+Solving+%7C+Development;Building+my+future+one+line+at+a+time"/>
 
 <br/>
 
@@ -22,16 +17,16 @@
 ## `01` // ABOUT ME
 
 ```text
-┌──────────────────────────────────────────────┐
-│              SYSTEM USER PROFILE             │
-├──────────────────────────────────────────────┤
-│  NAME       : Rohan Wavhal                   │
-│  EDUCATION  : BE - E&TC                      │
-│  LOCATION   : Pune, India                    │
-│  ROLE       : Aspiring Python Developer      │
-│  LEARNING   : Python Full Stack Development  │
-│  INTEREST   : Coding | Technology | SQL      │
-└──────────────────────────────────────────────┘
+╔══════════════════════════════════════════════╗
+║               SYSTEM USER PROFILE            ║
+╠══════════════════════════════════════════════╣
+║ NAME       : Rohan Wavhal                    ║
+║ EDUCATION  : BE - E&TC                       ║
+║ LOCATION   : Pune, India                     ║
+║ ROLE       : Aspiring Python Developer       ║
+║ LEARNING   : Python Full Stack Development   ║
+║ INTEREST   : Coding | Technology | SQL       ║
+╚══════════════════════════════════════════════╝
 ```
 
 - 🎓 BE Graduate in Electronics & Telecommunication.
@@ -45,8 +40,6 @@
 
 ## `02` // CURRENT MISSION
 
-<div align="center">
-
 | MISSION | STATUS |
 |:---|:---:|
 | Core Python | 🔄 Learning |
@@ -55,8 +48,6 @@
 | JavaScript | 🎯 Upcoming |
 | Django | 🎯 Upcoming |
 | React | 🎯 Upcoming |
-
-</div>
 
 ---
 
@@ -120,15 +111,15 @@
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=rohanwavhal13-sys&show_icons=true&hide_border=true&bg_color=090014&title_color=CBA6F7&icon_color=BB86FC&text_color=E6CCFF&rank_icon=github"/>
+<img src="https://github-readme-stats.vercel.app/api?username=rohanwavhal13-sys&show_icons=true&hide_border=true&bg_color=090014&title_color=CBA6F7&icon_color=BB86FC&text_color=E6CCFF&rank_icon=github" width="95%" alt="GitHub Statistics"/>
 
 <br/>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanwavhal13-sys&layout=compact&hide_border=true&bg_color=090014&title_color=CBA6F7&text_color=E6CCFF"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanwavhal13-sys&layout=compact&hide_border=true&bg_color=090014&title_color=CBA6F7&text_color=E6CCFF" width="95%" alt="Top Languages"/>
 
 <br/>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=rohanwavhal13-sys&theme=midnight-purple&hide_border=true&background=090014&ring=CBA6F7&fire=BB86FC&currStreakLabel=CBA6F7"/>
+<img src="https://streak-stats.demolab.com/?user=rohanwavhal13-sys&theme=midnight-purple&hide_border=true&background=090014&ring=CBA6F7&fire=BB86FC&currStreakLabel=CBA6F7" width="95%" alt="GitHub Streak"/>
 
 </div>
 
@@ -137,12 +128,16 @@
 ## `06` // FUTURE OBJECTIVES
 
 ```text
-[01]  MASTER CORE PYTHON          [IN PROGRESS]
-[02]  IMPROVE SQL SKILLS          [CONTINUOUS]
-[03]  LEARN HTML / CSS / JS       [UPCOMING]
-[04]  LEARN DJANGO & REACT        [UPCOMING]
-[05]  BUILD REAL-WORLD PROJECTS   [TARGET]
-[06]  BECOME A SOFTWARE DEVELOPER [MISSION]
+╔══════════════════════════════════════════════╗
+║              FUTURE OBJECTIVES               ║
+╠══════════════════════════════════════════════╣
+║ [01] MASTER CORE PYTHON          [IN PROGRESS]║
+║ [02] IMPROVE SQL SKILLS          [CONTINUOUS] ║
+║ [03] LEARN HTML / CSS / JS       [UPCOMING]   ║
+║ [04] LEARN DJANGO & REACT        [UPCOMING]   ║
+║ [05] BUILD REAL-WORLD PROJECTS   [TARGET]     ║
+║ [06] BECOME A SOFTWARE DEVELOPER [MISSION]   ║
+╚══════════════════════════════════════════════╝
 ```
 
 ---
@@ -150,23 +145,36 @@
 ## `07` // SYSTEM TERMINAL
 
 ```python
+# ==========================================
+#          ROHAN WAVHAL - TERMINAL
+# ==========================================
+
 class RohanWavhal:
 
     def __init__(self):
         self.name = "Rohan Wavhal"
         self.role = "Aspiring Python Developer"
-        self.language = ["Python", "SQL"]
-        self.mindset = "Never Stop Learning"
+        self.skills = ["Python", "SQL"]
+        self.status = "Learning and Building"
+        self.mindset = "Never Give Up"
 
-    def mission(self):
-        return "Learn, Build, Improve, Repeat."
+    def show_profile(self):
+        print("USER:", self.name)
+        print("ROLE:", self.role)
+        print("SKILLS:", ", ".join(self.skills))
+        print("STATUS:", self.status)
+        print("MINDSET:", self.mindset)
+
+    def execute_mission(self):
+        return "LEARN | BUILD | IMPROVE | REPEAT"
 
 
 developer = RohanWavhal()
 
-print(developer.mission())
+developer.show_profile()
+print("MISSION:", developer.execute_mission())
 
-# SYSTEM STATUS: WORK IN PROGRESS
+# SYSTEM STATUS: ONLINE
 # ERROR 404: GIVING UP NOT FOUND
 ```
 
