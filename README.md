@@ -1,216 +1,195 @@
-<!-- ═══════════════════════════════════════════════ -->
-<!--              ROHAN CYBER PROFIL              -->
-<!-- ═══════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:39205E,100:BA8CFF&height=220&section=header&text=ROHAN%20WAVHAL&fontSize=55&fontColor=E9D5FF&animation=twinkling&fontAlignY=38&desc=PYTHON%20FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080014,50:43206B,100:C8A2FF&height=200&section=header&text=ROHAN%20WAVHAL&fontSize=52&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=PYTHON%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=60" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=C9A7FF&center=true&vCenter=true&width=700&lines=Initializing+ROHAN+OS...;Welcome+to+my+Digital+World;Python+%7C+SQL+%7C+Web+Development;Think.+Code.+Build.+Innovate." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=C8A2FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+world;Python+%7C+SQL+%7C+Web+Development;Learning+%2F+Building+%2F+Innovating" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-BA8CFF?style=for-the-badge&logo=linux&logoColor=white"/>
-<img src="https://img.shields.io/badge/PROFILE-CYBER_MODE-C9A7FF?style=for-the-badge"/>
-<img src="https://komarev.com/ghpvc/?username=rohanwayhal13-sys&style=for-the-badge&color=9B72CF&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/badge/PROFILE-CYBER_MODE-C8A2FF?style=for-the-badge&labelColor=10091A" />
+<img src="https://img.shields.io/badge/LOCATION-PUNE%2C%20INDIA-A78BFA?style=for-the-badge&labelColor=10091A" />
 
 </div>
 
 ---
 
-## 👾 WHO AM I?
+## `01` // SYSTEM PROFILE
 
-```python
-class RohanWavhal:
-
-    def __init__(self):
-        self.name = "Rohan Wavhal"
-        self.role = "Aspiring Python Full Stack Developer"
-        self.language = ["Python", "SQL"]
-        self.currently_learning = [
-            "Python Development",
-            "HTML & CSS",
-            "Web Development"
-        ]
-        self.interests = [
-            "Software Development",
-            "Artificial Intelligence",
-            "Problem Solving"
-        ]
-
-    def mission(self):
-        return "Learn. Build. Innovate. Repeat."
-
-developer = RohanWavhal()
-print(developer.mission())
+```text
+╔══════════════════════════════════════════╗
+║             USER INFORMATION            ║
+╠══════════════════════════════════════════╣
+║  NAME       : ROHAN WAVHAL               ║
+║  ROLE       : ASPIRING PYTHON DEVELOPER  ║
+║  EDUCATION  : BE - E&TC                  ║
+║  LOCATION   : PUNE, INDIA                ║
+║  INTEREST   : SOFTWARE DEVELOPMENT       ║
+║  STATUS     : LEARNING & BUILDING        ║
+╚══════════════════════════════════════════╝
 ```
 
+## `02` // ABOUT ME
+
+<img align="right" width="125" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+
+- 👋 Hi, I'm **Rohan Wavhal**.
+- 🎓 BE Graduate in Electronics & Telecommunication.
+- 🐍 Learning Python Programming.
+- 🗄️ Practicing SQL and Database Management.
+- 🌐 Exploring Web Development.
+- 🤖 Interested in AI and Software Development.
+- 🚀 Working towards becoming a Python Full Stack Developer.
+
+<br clear="right"/>
+
 ---
 
-## ⚡ TECH ARSENAL
+## `03` // TECH ARSENAL
 
 <div align="center">
 
-### PROGRAMMING LANGUAGES
+**PROGRAMMING & DATABASE**
 
-<img src="https://skillicons.dev/icons?i=python,mysql&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" />
 
-### WEB DEVELOPMENT
+**FRONTEND DEVELOPMENT**
 
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
 
-### FRAMEWORKS & TOOLS
+**BACKEND DEVELOPMENT**
 
-<img src="https://skillicons.dev/icons?i=django,git,github,vscode,linux&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=django,flask&theme=dark" />
+
+**DEVELOPER TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
 
 </div>
 
 ---
 
-## ⌬ CURRENT MISSION
+## `04` // CURRENT MISSION
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/DEVELOPMENT-MODE_ACTIVE-BA8CFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DEVELOPMENT_STATUS-IN_PROGRESS-C8A2FF?style=for-the-badge" />
 
 </div>
 
 ```text
-╔════════════════════════════════════════════════╗
-║             ROHAN DEVELOPMENT OS               ║
-╠════════════════════════════════════════════════╣
-║                                                ║
-║  [01] PYTHON PROGRAMMING       >> IN PROGRESS  ║
-║  [02] SQL DATABASE             >> PRACTICING   ║
-║  [03] HTML & CSS               >> LEARNING     ║
-║  [04] JAVASCRIPT               >> UPCOMING     ║
-║  [05] DJANGO FRAMEWORK         >> UPCOMING     ║
-║  [06] REACT JS                 >> UPCOMING     ║
-║  [07] FULL STACK DEVELOPMENT   >> TARGET      ║
-║                                                ║
-╠════════════════════════════════════════════════╣
-║  OBJECTIVE: BECOME A SOFTWARE ENGINEER         ║
-║  STATUS: MISSION IN PROGRESS                  ║
-╚════════════════════════════════════════════════╝
+[01] PYTHON PROGRAMMING      >> LEARNING
+[02] SQL DATABASE            >> PRACTICING
+[03] HTML & CSS              >> LEARNING
+[04] JAVASCRIPT              >> UPCOMING
+[05] DJANGO FRAMEWORK        >> UPCOMING
+[06] REACT JS                >> UPCOMING
+[07] FULL STACK DEVELOPMENT  >> TARGET
 ```
 
 ---
 
-## 🗂 PROJECT DATABASE
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PROJECT_ARCHIVE-ACCESS_GRANTED-BA8CFF?style=for-the-badge&logo=github"/>
-
-</div>
+## `05` // PROJECT DATABASE
 
 | PROJECT | TECHNOLOGY | STATUS |
 |:---|:---|:---|
 | EV Dashboard Monitoring System | Python, Raspberry Pi | Completed |
 | Python Practice Programs | Python | Learning |
-| SQL Query Collection | Oracle SQL | Practicing |
+| SQL Practice Queries | Oracle SQL | Practicing |
 | Full Stack Web Application | Python, Django, MySQL | Planned |
 
 ---
 
-## 📊 GITHUB PERFORMANCE
+## `06` // GITHUB PERFORMANCE
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rohanwayhal13-sys&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0B14&title_color=C9A7FF&icon_color=BA8CFF&text_color=E6D9FF"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanwayhal13-sys&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0B14&title_color=C9A7FF&text_color=E6D9FF"/>
+<img src="https://github-readme-stats.vercel.app/api?username=rohanwavhal13-sys&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0B14&title_color=C8A2FF&icon_color=A78BFA&text_color=E9D5FF" width="95%" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=rohanwayhal13-sys&theme=midnight-purple&hide_border=true&background=0D0B14&ring=BA8CFF&fire=C9A7FF&currStreakLabel=C9A7FF"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanwavhal13-sys&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0B14&title_color=C8A2FF&text_color=E9D5FF" width="70%" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=rohanwavhal13-sys&theme=midnight-purple&hide_border=true&background=0D0B14&ring=C8A2FF&fire=A78BFA&currStreakLabel=C8A2FF" width="95%" />
 
 </div>
 
 ---
 
-## 🐍 CONTRIBUTION SNAKE
+## `07` // CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rohanwayhal13-sys/rohanwayhal13-sys/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/rohanwavhal13-sys/rohanwavhal13-sys/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake" />
 
 </div>
 
 ---
 
-## 🎯 FUTURE OBJECTIVES
+## `08` // FUTURE OBJECTIVES
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/NEXT_LEVEL-UNLOCKING-BA8CFF?style=for-the-badge&logo=target"/>
-
-</div>
-
-```bash
-[01] Master Python Programming
-[02] Advanced SQL & Database Management
-[03] Learn Django Framework
-[04] Master Frontend Development
-[05] Build Full Stack Applications
-[06] Explore Artificial Intelligence
-[07] Become a Professional Software Engineer
-
-MISSION STATUS: IN PROGRESS
+```text
+╔══════════════════════════════════════════╗
+║             FUTURE ROADMAP               ║
+╠══════════════════════════════════════════╣
+║                                          ║
+║  > MASTER PYTHON                         ║
+║  > ADVANCED SQL                          ║
+║  > LEARN DJANGO                          ║
+║  > MASTER JAVASCRIPT                     ║
+║  > LEARN REACT                            ║
+║  > BUILD REAL-WORLD PROJECTS             ║
+║  > BECOME SOFTWARE ENGINEER              ║
+║                                          ║
+╠══════════════════════════════════════════╣
+║  MISSION STATUS : IN PROGRESS            ║
+╚══════════════════════════════════════════╝
 ```
 
 ---
 
-## ⌨ SYSTEM TERMINAL
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=BA8CFF&center=true&vCenter=true&width=650&lines=rohan%40developer%3A~%24+whoami;Aspiring+Python+Full+Stack+Developer;rohan%40developer%3A~%24+python+mission.py;Learning+Never+Stops...;ACCESS+GRANTED+%E2%9C%93"/>
-
-</div>
+## `09` // SYSTEM TERMINAL
 
 ```bash
-┌──(rohan㉿developer)-[~]
-└─$ whoami
+rohan@developer:~$ whoami
 
 Rohan Wavhal
 
-┌──(rohan㉿developer)-[~]
-└─$ mission
+rohan@developer:~$ current_role
 
-Learn > Code > Debug > Build
+Aspiring Python Full Stack Developer
 
-┌──(rohan㉿developer)-[~]
-└─$ motto
+rohan@developer:~$ mission
 
-"Consistency beats perfection."
+Learn. Build. Debug. Innovate.
 
-┌──(rohan㉿developer)-[~]
-└─$ exit
+rohan@developer:~$ status
 
-[ CONNECTION: ALWAYS ACTIVE ]
+NEVER STOP LEARNING.
 ```
 
 ---
 
-## 🌐 CONNECT WITH ME
+## `10` // CONNECT WITH ME
 
 <div align="center">
 
-<a href="https://github.com/rohanwayhal13-sys">
-<img src="https://img.shields.io/badge/GitHub-Profile-BA8CFF?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/rohanwavhal13-sys">
+<img src="https://img.shields.io/badge/GITHUB-VISIT_PROFILE-C8A2FF?style=for-the-badge&logo=github&logoColor=white&labelColor=10091A" />
 </a>
 
-</div>
+<br/><br/>
 
----
+<img src="https://komarev.com/ghpvc/?username=rohanwavhal13-sys&label=PROFILE%20VISITORS&color=9B72CF&style=for-the-badge" />
 
-<div align="center">
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BA8CFF,50:39205E,100:090014&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080014,50:43206B,100:C8A2FF&height=120&section=footer" width="100%" />
 
-### `> THE FUTURE IS BUILT ONE LINE OF CODE AT A TIME_`
+### `> THINK DIFFERENT. CODE SMARTER. BUILD THE FUTURE.`
 
-**⚡ THINK • CODE • CREATE • REPEAT ⚡**
+**💜 THANKS FOR VISITING MY PROFILE 💜**
 
 </div>
